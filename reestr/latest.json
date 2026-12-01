@@ -1,6 +1,10 @@
 {
- "version": "2026.12.1.3",
- "file": "Reestr-2026.12.1.3.exe",
- "sha256": "20bb076da2259bf17d6cfe3920b99916cda875931930981f716fcd5de916e6bc",
- "notes": "Нова іконка програми"
+ "version": "2026.12.1.4",
+ "file": "Reestr-2026.12.1.4.exe",
+ "sha256": "d27a19da438e829a38b71e28429ac52483c4fe58e380920f130d1f2a3c3b53f6",
+ "asset": {
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.1.4/Reestr-2026.12.1.4.exe",
+  "sha256": "d27a19da438e829a38b71e28429ac52483c4fe58e380920f130d1f2a3c3b53f6"
+ },
+ "notes": "Оновлення тепер завантажуються з розділу Releases на GitHub"
 }

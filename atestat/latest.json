@@ -1,6 +1,10 @@
 {
- "version": "2026.12.1.6",
- "file": "Atestat-2026.12.1.6.exe",
- "sha256": "8b95192aed9fee59df65cbbfc30e8b46f20cf999ea88bf68d0493ae709364207",
- "notes": "Форма атестата знову на білому аркуші"
+ "version": "2026.12.1.7",
+ "file": "Atestat-2026.12.1.7.exe",
+ "sha256": "d98059d68e66f054595fc40c2bdefa78dfda519d00606d9a742cbcd71de50602",
+ "asset": {
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/atestat-2026.12.1.7/Atestat-2026.12.1.7.exe",
+  "sha256": "d98059d68e66f054595fc40c2bdefa78dfda519d00606d9a742cbcd71de50602"
+ },
+ "notes": "Оновлення тепер завантажуються з розділу Releases на GitHub"
 }
