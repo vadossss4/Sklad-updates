@@ -1,10 +1,10 @@
 {
- "version": "2026.12.1.4",
+ "version": "2026.12.1.5",
  "file": "Reestr-2026.12.1.4.exe",
  "sha256": "d27a19da438e829a38b71e28429ac52483c4fe58e380920f130d1f2a3c3b53f6",
  "asset": {
-  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.1.4/Reestr-2026.12.1.4.exe",
-  "sha256": "d27a19da438e829a38b71e28429ac52483c4fe58e380920f130d1f2a3c3b53f6"
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.1.5/Reestr-2026.12.1.5.exe",
+  "sha256": "8416c2b0e25eaabdb8dcde619048b788d5308d362f03a6811c81f08f6a0dfb52"
  },
- "notes": "Оновлення тепер завантажуються з розділу Releases на GitHub"
+ "notes": "Новий розділ «Реєстр номенклатури»: окрема база справ, додавання справ, пошук, наступний том, експорт та імпорт Excel. Меню зліва поділено на «Реєстр ФЕС» і «Реєстр номенклатури»."
 }
