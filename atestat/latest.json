@@ -1,10 +1,10 @@
 {
- "version": "2026.12.1.7",
+ "version": "2026.12.1.8",
  "file": "Atestat-2026.12.1.7.exe",
  "sha256": "d98059d68e66f054595fc40c2bdefa78dfda519d00606d9a742cbcd71de50602",
  "asset": {
-  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/atestat-2026.12.1.7/Atestat-2026.12.1.7.exe",
-  "sha256": "d98059d68e66f054595fc40c2bdefa78dfda519d00606d9a742cbcd71de50602"
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/atestat-2026.12.1.8/Atestat-2026.12.1.8.exe",
+  "sha256": "364730ff01ffd33703fc035b35f8867e1a0857827b026b4ca179884e72ab8d8a"
  },
- "notes": "Оновлення тепер завантажуються з розділу Releases на GitHub"
+ "notes": "У базі в стовпці «Військовослужбовець» — ПІБ першого і «+N», скільки ще людей в атестаті (наведіть мишку — повний список)"
 }
