@@ -1,10 +1,10 @@
 {
- "version": "2026.12.1.8",
+ "version": "2026.12.1.9",
  "file": "Reestr-2026.12.1.4.exe",
  "sha256": "d27a19da438e829a38b71e28429ac52483c4fe58e380920f130d1f2a3c3b53f6",
  "asset": {
-  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.1.8/Reestr-2026.12.1.8.exe",
-  "sha256": "e227444a223d21e81185ebfc46e0fdda6cc88b6ea295aafa09c1c192ad993c9d"
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.1.9/Reestr-2026.12.1.9.exe",
+  "sha256": "bbc7747a1c1ba37ac93d93c0d74173d74a612a5562a1a7cc67433c00885a86eb"
  },
- "notes": "Швидкий пошук у Реєстрі номенклатури: таблиця й картка справи відкриваються миттєво, пошук не гальмує під час друку."
+ "notes": "Пошук документа в Реєстрі номенклатури: окремий список знайдених документів з описів (назва, номер, дата, аркуші, справа й том); подвійний клік відкриває справу саме на цьому документі."
 }
