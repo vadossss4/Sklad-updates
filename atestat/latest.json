@@ -1,10 +1,10 @@
 {
- "version": "2026.12.3.2",
+ "version": "2026.12.3.3",
  "file": "Atestat-2026.12.1.7.exe",
  "sha256": "d98059d68e66f054595fc40c2bdefa78dfda519d00606d9a742cbcd71de50602",
  "asset": {
-  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/atestat-2026.12.3.2/Atestat-2026.12.3.2.exe",
-  "sha256": "8af81d09d2929868e84c7b10871894e0e4a81eac666b7b4e67e8a2187b888f0a"
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/atestat-2026.12.3.3/Atestat-2026.12.3.3.exe",
+  "sha256": "38457f58bf0b0639a679bedeaad44d510f77eee2c0947102132c5d3907b0346d"
  },
- "notes": "Вкладка вибраної книги виділяється кольором. У новому атестаті «Підстава» вже заповнена: наказ ком. в/ч №000 від 01.01.2026 — лишається вписати номер і дату."
+ "notes": "Вивантаження в Excel розбито на аркуші по книгах (як у файлі для імпорту): кожна книга — окремий аркуш, перші колонки такі самі, файл можна імпортувати назад."
 }
