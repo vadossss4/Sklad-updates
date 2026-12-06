@@ -1,10 +1,10 @@
 {
- "version": "2026.12.3.1",
+ "version": "2026.12.6.1",
  "file": "Reestr-2026.12.1.4.exe",
  "sha256": "d27a19da438e829a38b71e28429ac52483c4fe58e380920f130d1f2a3c3b53f6",
  "asset": {
-  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.3.1/Reestr-2026.12.3.1.exe",
-  "sha256": "2318a95027fbf81031c6fce574f24ba61868afdfbf42938cb5751db9b06f13f9"
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.6.1/Reestr-2026.12.6.1.exe",
+  "sha256": "9dc9a9e73aa7a66efed89287bba547772c31efbd31e15da9146a01fde2fe814e"
  },
- "notes": "Виправлено помилку «Failed to load Python DLL» при запуску після автооновлення (діє з наступного оновлення)"
+ "notes": "Новий вигляд: спокійніші кольори, шапки таблиць, значки меню, індикатор режиму реєстру замість кольорової рамки; вирівняні відступи"
 }
