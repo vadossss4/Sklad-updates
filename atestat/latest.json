@@ -1,10 +1,10 @@
 {
- "version": "2026.12.3.3",
+ "version": "2026.12.3.4",
  "file": "Atestat-2026.12.1.7.exe",
  "sha256": "d98059d68e66f054595fc40c2bdefa78dfda519d00606d9a742cbcd71de50602",
  "asset": {
-  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/atestat-2026.12.3.3/Atestat-2026.12.3.3.exe",
-  "sha256": "38457f58bf0b0639a679bedeaad44d510f77eee2c0947102132c5d3907b0346d"
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/atestat-2026.12.3.4/Atestat-2026.12.3.4.exe",
+  "sha256": "8b93f871597da20cc8ade34cf76ea2578ef6c1442114ce878bc254a5872a28dd"
  },
- "notes": "Вивантаження в Excel розбито на аркуші по книгах (як у файлі для імпорту): кожна книга — окремий аркуш, перші колонки такі самі, файл можна імпортувати назад."
+ "notes": "Оновлено вигляд: єдиний набір лінійних іконок, один акцент, спокійніші кольори й шрифти, статуси без кольорових плашок, світла шапка таблиці, примітка на формі під печаткою."
 }
