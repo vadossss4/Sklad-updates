@@ -1,10 +1,10 @@
 {
- "version": "2026.12.7.1",
+ "version": "2026.12.7.2",
  "file": "Reestr-2026.12.1.4.exe",
  "sha256": "d27a19da438e829a38b71e28429ac52483c4fe58e380920f130d1f2a3c3b53f6",
  "asset": {
-  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.7.1/Reestr-2026.12.7.1.exe",
-  "sha256": "67622229528dfbfa6ded5b0da1af8d93864471276f50f9add6afaa56378345e6"
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.7.2/Reestr-2026.12.7.2.exe",
+  "sha256": "325c6eb1e2370e264381314c8586f624981890bac685bfa71fbc18b8c2eda710"
  },
- "notes": "Сортування: клік по заголовку колонки в базі реєстрів, у справах номенклатури та в знайдених документах (дати й номери — по порядку)"
+ "notes": "Додати справу: кількість аркушів тепер вводиться нормально (раніше цифри могли переплутатися)"
 }
