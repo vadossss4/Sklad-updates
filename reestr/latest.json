@@ -1,10 +1,10 @@
 {
- "version": "2026.12.7.3",
+ "version": "2026.12.7.4",
  "file": "Reestr-2026.12.1.4.exe",
  "sha256": "d27a19da438e829a38b71e28429ac52483c4fe58e380920f130d1f2a3c3b53f6",
  "asset": {
-  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.7.3/Reestr-2026.12.7.3.exe",
-  "sha256": "3e0f9730ce5481fbb02f26acb2bdceaf2756bbe38f604e5ecb6498b4c5df72c3"
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.7.4/Reestr-2026.12.7.4.exe",
+  "sha256": "6ace472b2f974e874858fbd31fda9e2d081417acad7e2926085557b89982bd16"
  },
- "notes": "Виправлено текст повідомлень про оновлення"
+ "notes": "Щоденна резервна копія баз (останні 30 днів у папці backups) і копія перед імпортом та видаленням\nІмпорт з Excel і Word: періоди на межі року (реєстр у січні з грудневим періодом) визначаються правильно"
 }
