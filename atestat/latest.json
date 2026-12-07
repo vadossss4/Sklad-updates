@@ -1,10 +1,10 @@
 {
- "version": "2026.12.3.4",
+ "version": "2026.12.7.1",
  "file": "Atestat-2026.12.1.7.exe",
  "sha256": "d98059d68e66f054595fc40c2bdefa78dfda519d00606d9a742cbcd71de50602",
  "asset": {
-  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/atestat-2026.12.3.4/Atestat-2026.12.3.4.exe",
-  "sha256": "8b93f871597da20cc8ade34cf76ea2578ef6c1442114ce878bc254a5872a28dd"
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/atestat-2026.12.7.1/Atestat-2026.12.7.1.exe",
+  "sha256": "673d0f525f4b608deed8ee125db3e40f576f3784259af0211b324fab66546769"
  },
- "notes": "Оновлено вигляд: єдиний набір лінійних іконок, один акцент, спокійніші кольори й шрифти, статуси без кольорових плашок, світла шапка таблиці, примітка на формі під печаткою."
+ "notes": "Атестат відкривається в окремому вікні Excel — щоб друк на бланку не з'їжджав через налаштування вже відкритого Excel."
 }
