@@ -1,10 +1,10 @@
 {
- "version": "2026.12.7.1",
+ "version": "2026.12.7.2",
  "file": "Atestat-2026.12.1.7.exe",
  "sha256": "d98059d68e66f054595fc40c2bdefa78dfda519d00606d9a742cbcd71de50602",
  "asset": {
-  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/atestat-2026.12.7.1/Atestat-2026.12.7.1.exe",
-  "sha256": "673d0f525f4b608deed8ee125db3e40f576f3784259af0211b324fab66546769"
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/atestat-2026.12.7.2/Atestat-2026.12.7.2.exe",
+  "sha256": "b9c9c9e413e0269a112047564935ae62cea6e17db57b69ee766aa18241b75c55"
  },
- "notes": "Атестат відкривається в окремому вікні Excel — щоб друк на бланку не з'їжджав через налаштування вже відкритого Excel."
+ "notes": "Налаштування: кнопка «Відновити з копії» — повернути базу з резервної копії (поточна база перед цим зберігається в backups)"
 }
