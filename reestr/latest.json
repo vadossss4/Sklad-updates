@@ -1,10 +1,10 @@
 {
- "version": "2026.12.7.2",
+ "version": "2026.12.7.3",
  "file": "Reestr-2026.12.1.4.exe",
  "sha256": "d27a19da438e829a38b71e28429ac52483c4fe58e380920f130d1f2a3c3b53f6",
  "asset": {
-  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.7.2/Reestr-2026.12.7.2.exe",
-  "sha256": "325c6eb1e2370e264381314c8586f624981890bac685bfa71fbc18b8c2eda710"
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.7.3/Reestr-2026.12.7.3.exe",
+  "sha256": "3e0f9730ce5481fbb02f26acb2bdceaf2756bbe38f604e5ecb6498b4c5df72c3"
  },
- "notes": "Додати справу: кількість аркушів тепер вводиться нормально (раніше цифри могли переплутатися)"
+ "notes": "Виправлено текст повідомлень про оновлення"
 }
