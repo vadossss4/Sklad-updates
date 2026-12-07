@@ -1,10 +1,10 @@
 {
- "version": "2026.12.7.2",
+ "version": "2026.12.7.3",
  "file": "Atestat-2026.12.1.7.exe",
  "sha256": "d98059d68e66f054595fc40c2bdefa78dfda519d00606d9a742cbcd71de50602",
  "asset": {
-  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/atestat-2026.12.7.2/Atestat-2026.12.7.2.exe",
-  "sha256": "b9c9c9e413e0269a112047564935ae62cea6e17db57b69ee766aa18241b75c55"
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/atestat-2026.12.7.3/Atestat-2026.12.7.3.exe",
+  "sha256": "cc0b2e733f02c038a6894c923c79749c18fd8b5bc2a07e51caab9d16625b2dd5"
  },
- "notes": "Налаштування: кнопка «Відновити з копії» — повернути базу з резервної копії (поточна база перед цим зберігається в backups)"
+ "notes": "Налаштування: «Атестати з іншої копії програми» — перенести атестати з atestat.db іншого комп'ютера з усіма полями; дублі пропускаються, той самий № з іншою людиною показується й не переноситься"
 }
