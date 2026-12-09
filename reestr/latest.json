@@ -1,10 +1,10 @@
 {
- "version": "2026.12.8.1",
+ "version": "2026.12.9.1",
  "file": "Reestr-2026.12.1.4.exe",
  "sha256": "d27a19da438e829a38b71e28429ac52483c4fe58e380920f130d1f2a3c3b53f6",
  "asset": {
-  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.8.1/Reestr-2026.12.8.1.exe",
-  "sha256": "7600f023bf8896d972a1e02c609d809b7f4626f16210f3a8b86e5d88a6111759"
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.9.1/Reestr-2026.12.9.1.exe",
+  "sha256": "04fb459f4ba983dfb03bba7d72c081f617d9aedeb46905a5abf73f0bf8c7e820"
  },
- "notes": "Підрозділ «Інший» додається без періоду; період можна вибрати або прибрати будь-коли (пункт «Без періоду» у списку)"
+ "notes": "Копіювання рядків у базах (Ctrl+C або правий клік → Копіювати рядки) для вставки в Excel; кілька рядків — через Shift або Ctrl"
 }
