@@ -1,10 +1,10 @@
 {
- "version": "2026.12.12.4",
+ "version": "2026.12.12.5",
  "file": "Reestr-2026.12.1.4.exe",
  "sha256": "d27a19da438e829a38b71e28429ac52483c4fe58e380920f130d1f2a3c3b53f6",
  "asset": {
-  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.12.4/Reestr-2026.12.12.4.exe",
-  "sha256": "329272cc1f92e2f49c2437ce83ce61c69bd7fc7f946cc9eedda36d42c33e1a22"
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.12.5/Reestr-2026.12.12.5.exe",
+  "sha256": "4b73773e210ad5c7532ee48bb3c5211853f7916cb0747152298aec19555b7e9f"
  },
- "notes": "Титульний лист справи з вашого шаблону: перегляд у формі, друк титулки та напису з опису (клік по листу або «Друк обкладинки»)"
+ "notes": "Наведення на титульний лист: сторінка розмивається й з'являється «ДРУК»"
 }
