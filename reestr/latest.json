@@ -1,10 +1,10 @@
 {
- "version": "2026.12.12.2",
+ "version": "2026.12.12.3",
  "file": "Reestr-2026.12.1.4.exe",
  "sha256": "d27a19da438e829a38b71e28429ac52483c4fe58e380920f130d1f2a3c3b53f6",
  "asset": {
-  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.12.2/Reestr-2026.12.12.2.exe",
-  "sha256": "521a9f05c8f7a6ccd43845997065082c3f14f7f6b63b33c2be5d98f6b985eefb"
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.12.3/Reestr-2026.12.12.3.exe",
+  "sha256": "3d7669201c69212569bce3a1552fa000f6207f25f975db932ff8acda9ae6e674"
  },
- "notes": "Реєстри та справи розділені по роках: вкладки знизу, як аркуші в Excel"
+ "notes": "Нова форма «Додати справу»: поля з підписами зверху та обкладинка справи, що заповнюється під час введення"
 }
