@@ -1,10 +1,10 @@
 {
- "version": "2026.12.12.9",
+ "version": "2026.12.12.10",
  "file": "Reestr-2026.12.1.4.exe",
  "sha256": "d27a19da438e829a38b71e28429ac52483c4fe58e380920f130d1f2a3c3b53f6",
  "asset": {
-  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.12.9/Reestr-2026.12.12.9.exe",
-  "sha256": "43fdf048f9639f6d84e928ab7b36550328097c49f7d422871619d06b909eca25"
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.12.10/Reestr-2026.12.12.10.exe",
+  "sha256": "104b8f251eef78c67d8bef09de03304d3d5218b3061bac0966e7cc6a09f010c4"
  },
- "notes": "Титульний лист і напис опису відкриваються одним файлом Word (дві сторінки)"
+ "notes": "Меню ліворуч згортається (стрілка або Ctrl+B), перегляд аркуша в реєстрі можна сховати"
 }
