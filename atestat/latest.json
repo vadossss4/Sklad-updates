@@ -1,10 +1,10 @@
 {
- "version": "2026.12.17.1",
+ "version": "2026.12.17.2",
  "file": "Atestat-2026.12.1.7.exe",
  "sha256": "d98059d68e66f054595fc40c2bdefa78dfda519d00606d9a742cbcd71de50602",
  "asset": {
-  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/atestat-2026.12.17.1/Atestat-2026.12.17.1.exe",
-  "sha256": "82f2e1b2454bb98b8d4152e1019b4bc06190d9f41031d56050b946b67230517e"
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/atestat-2026.12.17.2/Atestat-2026.12.17.2.exe",
+  "sha256": "50f5472e158ece87a19615f3e37dfb19e160d2f268eb5a3ac6ca25f76951fa1d"
  },
- "notes": "У правому нижньому куті видно, чи є в програмі ще хтось: зелена рамка — вільно, червона — зайнято (хто і з якого часу)"
+ "notes": "Позначка «Вільно» тепер горить рівно, без блимання. Блимає лише червона «Зайнято», коли в програмі вже хтось є."
 }
