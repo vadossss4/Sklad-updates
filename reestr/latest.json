@@ -1,10 +1,10 @@
 {
- "version": "2026.12.12.10",
+ "version": "2026.12.17.1",
  "file": "Reestr-2026.12.1.4.exe",
  "sha256": "d27a19da438e829a38b71e28429ac52483c4fe58e380920f130d1f2a3c3b53f6",
  "asset": {
-  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.12.10/Reestr-2026.12.12.10.exe",
-  "sha256": "104b8f251eef78c67d8bef09de03304d3d5218b3061bac0966e7cc6a09f010c4"
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.17.1/Reestr-2026.12.17.1.exe",
+  "sha256": "60ef71292fafb0eaeb5cdcb15b8c9cd6b1a9a189bae79814770a9ddc82f6d66d"
  },
- "notes": "Меню ліворуч згортається (стрілка або Ctrl+B), перегляд аркуша в реєстрі можна сховати"
+ "notes": "Праворуч унизу видно, чи відкрита програма ще в когось зі спільної папки"
 }
