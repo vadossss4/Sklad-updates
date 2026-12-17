@@ -1,10 +1,10 @@
 {
- "version": "2026.12.17.2",
+ "version": "2026.12.17.3",
  "file": "Reestr-2026.12.1.4.exe",
  "sha256": "d27a19da438e829a38b71e28429ac52483c4fe58e380920f130d1f2a3c3b53f6",
  "asset": {
-  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.17.2/Reestr-2026.12.17.2.exe",
-  "sha256": "ec04db6721b44dc757fe514a8a2f979ea9149495e8ecba67f5d327a618b45f3d"
+  "url": "https://github.com/vadossss4/Sklad-updates/releases/download/reestr-2026.12.17.3/Reestr-2026.12.17.3.exe",
+  "sha256": "4c0905f561683ce77e9fb7bad7bb67f78c92f21f3c19fc3778836fb0ac7c0ebb"
  },
- "notes": "Позначка «Вільно / Програма зайнята» в рамці: плавно блимає зеленим або червоним"
+ "notes": "Позначка блимає лише коли програма зайнята; коли вільно — просто зелена"
 }
